@@ -3,7 +3,7 @@
 </div>
 
 # Fast Leaf Decay
-Exactly what it says on the tin. Makes leaves decay pretty much instantly. Available as a datapack and fully supported by all the major mod loaders.
+Exactly what it says on the tin. Makes leaves decay pretty much instantly. Available on all major mod loaders and as a datapack.
 
 ## FAQ
 **Q:** Mod support?\
